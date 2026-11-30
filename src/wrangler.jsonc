@@ -1,0 +1,10 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "scale",
+  "compatibility_date": "2026-11-30",
+  "routes": [
+    { "pattern": "scale.guybruneau.app", "custom_domain": true }
+  ],
+  "observability": { "enabled": true },
+  "assets": { "not_found_handling": "single-page-application" }
+}

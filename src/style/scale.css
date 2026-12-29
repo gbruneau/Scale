@@ -215,3 +215,27 @@ table th {
         flex-direction: column;
     }
 }
+
+/* Support message and Ko-fi button in the header, in white (Ko-fi's red
+   for the button). */
+.supportMsg {
+    color: #fff;
+    margin: 0.4em 0 0.3em;
+}
+
+a.kofiBtn,
+a.kofiBtn:link,
+a.kofiBtn:visited {
+    display: inline-block;
+    padding: 0.25em 0.9em;
+    border-radius: 999px;
+    background-color: #ff5e5b;
+    color: #fff;
+    font-weight: bold;
+}
+
+a.kofiBtn:hover,
+a.kofiBtn:active {
+    background-color: #e04844;
+    color: #fff;
+}
